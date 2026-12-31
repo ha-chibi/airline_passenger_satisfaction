@@ -27,4 +27,4 @@ Lưu ý: đây là những mối liên hệ, chưa phải nguyên nhân. Điểm
 
 - Nguyễn Hà Chi_A52529 (Trưởng nhóm): phân chia nhiệm vụ, đọc dữ và khám phá dữ liệu( phần 1), làm sạch dữ liệu( phần 2)
 - Phùng Thị Kiều Trang_A55091: biến đổi dữ liệu( phần 3) và phân tích dữ liệu, trả lời câu hỏi( phần 4), làm readme 
-- Lương Ngọc Khánh_A55118: biểu đồ và trực quan hoá( phần 5), làm bài thuyêt trình
+- Lương Ngọc Khánh_A55118: biểu đồ và trực quan hoá( phần 5)
