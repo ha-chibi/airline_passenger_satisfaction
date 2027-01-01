@@ -20,7 +20,7 @@ Vài điều nhóm thấy được:
 - Khách đi công tác hài lòng hơn hẳn khách đi việc riêng (58,8% so với 10%).
 - Làm thủ tục trực tuyến, giải trí và wifi là những điểm khác biệt rõ nhất giữa hai nhóm.
 
-Lưu ý: đây là những mối liên hệ, chưa phải nguyên nhân. Điểm dịch vụ bằng 0 chưa rõ ý nghĩa nên không được tính vào điểm trung bình.
+Lưu ý: Điểm dịch vụ bằng 0 chưa rõ ý nghĩa nên không được tính vào điểm trung bình.
 
 
 ## Đóng góp
